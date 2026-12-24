@@ -2,7 +2,7 @@ class Solution {
 public:
     int bulbSwitch(int n) {
         
-        return sqrt(n);
+        return (int)sqrt(n);
         
     }
 };
