@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Priyanshupal08/DSA/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/Priyanshupal08/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Priyanshupal08/DSA/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Priyanshupal08/DSA/tree/master/0319-bulb-switcher) |
 | [0477-total-hamming-distance](https://github.com/Priyanshupal08/DSA/tree/master/0477-total-hamming-distance) |
 | [0509-fibonacci-number](https://github.com/Priyanshupal08/DSA/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Priyanshupal08/DSA/tree/master/0877-stone-game) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Priyanshupal08/DSA/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Priyanshupal08/DSA/tree/master/1025-divisor-game) |
 | [3227-vowels-game-in-a-string](https://github.com/Priyanshupal08/DSA/tree/master/3227-vowels-game-in-a-string) |
 | [3828-final-element-after-subarray-deletions](https://github.com/Priyanshupal08/DSA/tree/master/3828-final-element-after-subarray-deletions) |
