@@ -11,7 +11,7 @@ public:
                 max=sum;
             }
             
-            if(sum<0 && i<n-1){
+            if(sum<0){
                 sum=0;
             }
 
